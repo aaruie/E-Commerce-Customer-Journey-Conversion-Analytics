@@ -59,7 +59,7 @@ Business Problem-Solving: Write and execute complex SQL queries to answer critic
 
 ## Power BI Dashboard
 
-👉 [E-comm Power BI Dashboard](https://github.com/aaruie/E-Commerce-Marketing-Conversion-Analytics-Project/blob/main/Ecommerce%20marketing%20dashboard.pdf)
+👉 [E-comm Power BI Dashboard](https://github.com/aaruie/E-Commerce-Customer-Journey-Conversion-Analytics/blob/main/Ecommerce%20marketing%20dashboard1.pdf)
 
 Key visuals include:
 
